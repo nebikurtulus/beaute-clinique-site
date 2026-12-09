@@ -122,7 +122,7 @@ def page(k):
 <meta property="og:type" content="website"><meta property="og:title" content="{e(t['title'])}"><meta property="og:description" content="{e(t['desc'])}"><meta property="og:url" content="{DOMAIN}{t['path']}"><meta property="og:image" content="{DOMAIN}/assets/og.jpg"><meta property="og:locale" content="{t['lang'].replace('-','_')}">
 <meta name="theme-color" content="#F7F2EC">
 <link rel="icon" href="{A}favicon.svg" type="image/svg+xml">
-<link rel="preload" href="{A}fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{A}fonts/newsreader-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="{A}bianca-hero-700.webp" imagesrcset="{A}bianca-hero-700.webp 700w, {A}bianca-hero-1100.webp 1100w" imagesizes="(min-width:960px) 520px, 86vw">
 <link rel="stylesheet" href="{A}site.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -153,7 +153,6 @@ def page(k):
 <div class="frame"></div>
 <div class="arch"><img src="{A}bianca-hero-700.webp" srcset="{A}bianca-hero-700.webp 700w, {A}bianca-hero-1100.webp 1100w" sizes="(min-width:960px) 520px, 86vw" alt="{e(t['alt_hero'])}" width="1100" height="1650" fetchpriority="high"></div>
 <div class="badge" aria-hidden="true"><svg viewBox="0 0 148 148"><defs><path id="c" d="M74 74m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#c">ESTÉTICA REGENERATIVA · TIJUCA · RIO DE JANEIRO ·</textPath></text></svg><img src="{A}diamante.svg" alt="" width="34" height="28"></div>
-<div class="mini"><img src="{A}recepcao-600.webp" alt="{e(t['alt_rec'])}" width="600" height="800" loading="lazy"></div>
 </div>
 </section>
 <div class="mq" aria-hidden="true"><div class="serif">{mq}{mq}</div></div>
