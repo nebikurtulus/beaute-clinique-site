@@ -106,7 +106,7 @@ def page(k):
     langs = ''.join(f'<a href="{T[x]["path"]}" lang="{T[x]["lang"]}" hreflang="{T[x]["lang"]}"{CUR if x==k else ""} title="{T[x]["name"]}">{x.upper()}</a>' for x in T)
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
     rows = ''.join(f'<a class="row" data-r href="{e(wa(t["wa_tr"].format(n.lower())))}" target="_blank" rel="noopener" data-wa><span class="n">0{i+1}</span><span class="rt"><span class="serif rn">{e(n)}</span><span class="rd">{e(d)}</span></span><b>{ARROW}</b></a>' for i,(n,d) in enumerate(t['rows']))
-    steps = ''.join(f'<div class="step" data-r><span class="serif sn">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
+    steps = ''.join(f'<div class="step" data-r><span class="serif sn" aria-hidden="true">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
     ids = ['tratamentos','sobre','como','onde']
     nav = ''.join(f'<a href="#{i}">{e(n)}</a>' for i,n in zip(ids,t['nav']))
     ld = '{"@context":"https://schema.org","@type":"BeautySalon","name":"Beauté Clinique Estética Regenerativa","url":"%s%s","image":"%s/assets/og.jpg","telephone":"+55 21 97874-5145","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 297 - sala 205","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-051","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.9235249,"longitude":-43.2310891},"sameAs":["%s"]}' % (DOMAIN, t['path'], DOMAIN, IG)
@@ -130,7 +130,7 @@ def page(k):
 </head>
 <body>
 <a class="skip" href="#main">{e(t['skip'])}</a>
-<div class="sug" id="sug" hidden></div>
+<div class="sug" id="sug" role="region" aria-label="{e(t['langl'])}" hidden></div>
 <header class="hd wrap">
 <a class="logo" href="{t['path']}" aria-label="Beauté Clinique"><img src="{A}monograma.svg" alt="" width="32" height="60"><img src="{A}wordmark.svg" alt="" width="212" height="28"></a>
 <nav class="nav" aria-label="Menu">{nav}</nav>
@@ -144,7 +144,7 @@ def page(k):
 <p class="lead up d3">{e(t['lead'])}</p>
 <div class="acts up d3">{btn(t['cta'], wa(t['wa']))}<a class="lnk plain" href="#tratamentos">{e(t['see'])}</a></div>
 <div class="stats up d4">
-<div><span class="serif big">5,0 <span class="stars">★★★★★</span></span><span>{e(t['st'][0][0])}</span></div>
+<div><span class="serif big">5,0 <span class="stars" aria-hidden="true">★★★★★</span></span><span>{e(t['st'][0][0])}</span></div>
 <div><span class="serif big">{e(t['st'][1][0])}</span><span>{e(t['st'][1][1])}</span></div>
 <div><span class="serif big">{e(t['st'][2][0])}</span><span>{e(t['st'][2][1])}</span></div>
 </div>
@@ -174,7 +174,7 @@ def page(k):
 </section>
 <section class="pf">
 <div class="wrap pfg">
-<div class="card rv" data-r><div class="score"><span class="serif">5,0</span><div><span class="stars">★★★★★</span><span>{e(t['rev_n'])}</span></div></div><p class="serif rq" lang="pt-BR">{e(t['rev'])}</p><p class="by">{e(t['rev_by'])}</p><a class="lnk" href="{MAPS}" target="_blank" rel="noopener">{e(t['rev_all'])}</a></div>
+<div class="card rv" data-r><div class="score"><span class="serif">5,0</span><div><span class="stars" aria-hidden="true">★★★★★</span><span>{e(t['rev_n'])}</span></div></div><p class="serif rq" lang="pt-BR">{e(t['rev'])}</p><p class="by">{e(t['rev_by'])}</p><a class="lnk" href="{MAPS}" target="_blank" rel="noopener">{e(t['rev_all'])}</a></div>
 <div class="card pr" data-r><img class="dia" src="{A}diamante.svg" alt="" width="240" height="200" loading="lazy"><p class="ey">{e(t['ey_pr'])}</p>{h(t['h_pr'])}<p class="body">{e(t['p_pr'])}</p>{btn(t['cta_pr'], wa(t['wa_pr']), 'light')}</div>
 </div>
 </section>
@@ -196,7 +196,7 @@ def page(k):
 <div class="ftb"><p>Beauté Clinique Estética Regenerativa · CNPJ 49.693.113/0001-09</p><p>{e(t['by'])} <a href="https://sparehourlabs.com" target="_blank" rel="noopener">Spare Hour Labs</a></p></div>
 </div>
 </footer>
-<div class="bar"><a class="btn" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta'])}<i>{ARROW}</i></a></div>
+<div class="bar" role="region" aria-label="WhatsApp"><a class="btn" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta'])}<i>{ARROW}</i></a></div>
 <script>window.BC={{k:"{k}",sug:{{en:["{T['en']['sug']}","/en/","English"],es:["{T['es']['sug']}","/es/","Español"]}}}}</script>
 <script src="{A}site.js" defer></script>
 </body>

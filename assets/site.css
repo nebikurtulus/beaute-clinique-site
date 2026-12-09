@@ -4,7 +4,7 @@
 @font-face{font-family:Jost;src:url(fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:Jost;src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Jost;src:url(fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-:root{--bg:#F7F2EC;--surface:#E9DFDA;--ink:#3B2420;--ink2:#6B5550;--line:#D9CCC6;--gold:#B08D57;--goldt:#7A6038;--goldl:#C9A978;--dark2:#2E1C19;--soft:#D9CCC6;--ease:cubic-bezier(.2,.7,.2,1)}
+:root{--bg:#F7F2EC;--surface:#E9DFDA;--ink:#3B2420;--ink2:#6B5550;--line:#D9CCC6;--gold:#B08D57;--goldt:#7A6038;--goldl:#C9A978;--gold2:#96753F;--dark2:#2E1C19;--soft:#D9CCC6;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;font-family:Jost,"Helvetica Neue",Arial,sans-serif;font-weight:400;color:var(--ink);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -28,7 +28,7 @@ h2.serif{font-size:clamp(42px,5vw,72px);line-height:1}
 .btn.light{background:var(--bg);color:var(--ink)}.btn.light i{background:var(--ink);color:var(--bg)}.btn.light:hover{background:#fff}
 .lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:500;font-size:14px;letter-spacing:.05em;text-underline-offset:6px;text-decoration-thickness:1px}
 .lnk.plain{text-decoration:none}.lnk:hover{text-decoration-color:var(--gold)}
-.stars{color:var(--gold);letter-spacing:.12em}
+.stars{color:var(--gold2);letter-spacing:.12em}
 
 /* header */
 .hd{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -40,7 +40,7 @@ h2.serif{font-size:clamp(42px,5vw,72px);line-height:1}
 .lang a{min-width:38px;min-height:44px;display:grid;place-items:center;text-decoration:none;color:var(--ink2)}
 .lang a[aria-current]{color:var(--ink);text-decoration:underline;text-underline-offset:6px}
 .sug{background:var(--ink);color:var(--bg);font-size:14px;padding:10px 20px;display:flex;justify-content:center;align-items:center;gap:16px}
-.sug[hidden]{display:none}.sug a{font-weight:500}.sug button{background:none;border:0;color:inherit;font:inherit;min-width:44px;min-height:44px;cursor:pointer}
+.sug[hidden]{display:none}.sug a{font-weight:500;display:inline-flex;align-items:center;min-height:44px}.sug button{background:none;border:0;color:inherit;font:inherit;min-width:44px;min-height:44px;cursor:pointer}
 
 /* hero */
 .hero{padding-top:20px;padding-bottom:56px;display:flex;flex-direction:column-reverse;gap:44px}
@@ -95,7 +95,7 @@ h2.serif{font-size:clamp(42px,5vw,72px);line-height:1}
 .howh{display:flex;flex-direction:column;gap:12px;align-items:flex-start}.howh>div{display:flex;flex-direction:column;gap:18px}
 .steps{border-bottom:1px solid var(--line)}
 .step{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:8px;row-gap:6px;padding:24px 0;border-top:1px solid var(--line)}
-.sn{font-size:56px;line-height:.9;color:var(--gold);grid-row:span 2}
+.sn{font-size:56px;line-height:.9;color:var(--gold2);grid-row:span 2}
 .step h3{font-size:28px;font-weight:400;line-height:1.1}.step p{font-size:14px;line-height:1.65;color:var(--ink2);font-weight:300}
 
 /* proof */
@@ -136,7 +136,9 @@ h2.serif{font-size:clamp(42px,5vw,72px);line-height:1}
 .ft .logo img:first-child{height:52px;width:auto}.ft .logo img:last-child{width:190px}
 .ftc{display:flex;flex-direction:column;gap:12px}
 .ftb{border-top:1px solid #4A3531;padding-top:16px;font-size:11px;display:flex;flex-direction:column;gap:4px}
-.ft a{text-underline-offset:4px}
+.ft a{text-underline-offset:4px;display:inline-block;padding:6px 0}
+.wh dd a{display:inline-block;padding:11px 0;margin:-11px 0}
+.mq:hover>div{animation-play-state:paused}
 
 /* sticky bar (mobile) */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,242,236,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .5s var(--ease)}
