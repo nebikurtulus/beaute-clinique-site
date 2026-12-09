@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beauteclinique.net.br/sitemap.xml
