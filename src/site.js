@@ -13,4 +13,10 @@
     new IntersectionObserver(function(es){past=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;upd();}).observe(hero);
     new IntersectionObserver(function(es){atEnd=es[0].isIntersecting;upd();},{threshold:.35}).observe(end);
   }
+  // language menu: close on outside click or Escape
+  var lm=d.querySelector('.lang');
+  if(lm){
+    d.addEventListener('click',function(ev){if(lm.open&&!lm.contains(ev.target))lm.open=false;});
+    d.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&lm.open){lm.open=false;lm.querySelector('summary').focus();}});
+  }
 })();

@@ -156,7 +156,10 @@ def h(parts, tag='h2', cls=''): return f'<{tag} class="serif {cls}">{e(parts[0])
 def page(k):
     t = T[k]; A = '/assets/'
     alts = ''.join(f'<link rel="alternate" hreflang="{T[x]["lang"]}" href="{DOMAIN}{T[x]["path"]}">' for x in T) + f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}/">'
-    langs = ''.join(f'<a href="{T[x]["path"]}" lang="{T[x]["lang"]}" hreflang="{T[x]["lang"]}"{CUR if x==k else ""} title="{T[x]["name"]}">{x.upper()}</a>' for x in T)
+    GLOBE = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M1.5 8h13M8 1.5c2 2.2 2 10.8 0 13M8 1.5c-2 2.2-2 10.8 0 13" fill="none" stroke="currentColor" stroke-width="1.1"/></svg>'
+    CHEV = '<svg class="chev" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>'
+    items = ''.join(f'<li><a href="{T[x]["path"]}" lang="{T[x]["lang"]}" hreflang="{T[x]["lang"]}"{CUR if x==k else ""}><span>{T[x]["name"]}</span><span class="cd" aria-hidden="true">{x.upper()}</span></a></li>' for x in T)
+    langs = f'<details class="lang"><summary aria-label="{e(t["langl"])}: {T[k]["name"]}">{GLOBE}<span>{k.upper()}</span>{CHEV}</summary><ul>{items}</ul></details>'
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
     def chips(lst): return ''.join(f'<li><a class="chip" href="{e(wa(t["wa_sv"].format(x)))}" target="_blank" rel="noopener" data-wa>{e(x)}{ARROW}</a></li>' for x in lst)
     rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul></div></div>' for i,(n,lst) in enumerate(t['groups']))
@@ -188,7 +191,7 @@ def page(k):
 <header class="hd wrap">
 <a class="logo" href="{t['path']}" aria-label="Beauté Clinique"><img src="{A}monograma.svg" alt="" width="32" height="60"><img src="{A}wordmark.svg" alt="" width="212" height="28"></a>
 <nav class="nav" aria-label="Menu">{nav}</nav>
-<div class="hr"><nav class="lang" aria-label="{e(t['langl'])}">{langs}</nav><a class="ghost" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta_short'])}</a></div>
+<div class="hr"><nav aria-label="{e(t['langl'])}">{langs}</nav><a class="ghost" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta_short'])}</a></div>
 </header>
 <main id="main">
 <section class="hero wrap">
