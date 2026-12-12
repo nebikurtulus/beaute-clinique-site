@@ -120,6 +120,7 @@ h2.serif{font-size:clamp(36px,4.3vw,62px);line-height:1.04}
 /* where */
 .wh{padding-top:72px;padding-bottom:72px;display:grid;gap:28px}
 .whp{aspect-ratio:5/6;border-radius:999px 999px 14px 14px;max-width:460px;width:100%}
+.whp img{object-position:50% 0;transform-origin:50% 0}
 .wht{display:flex;flex-direction:column;gap:24px}
 .wh dl{border-top:1px solid var(--line);font-size:15px;line-height:1.5}
 .wh dl div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
