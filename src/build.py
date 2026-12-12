@@ -155,7 +155,7 @@ def page(k):
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
     def chips(lst): return ''.join(f'<li><a class="chip" href="{e(wa(t["wa_sv"].format(x)))}" target="_blank" rel="noopener" data-wa>{e(x)}{ARROW}</a></li>' for x in lst)
     rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul></div></div>' for i,(n,lst) in enumerate(t['groups']))
-    sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-1000.webp 1000w" sizes="(min-width:960px) 300px, 45vw" alt="{e(a)}" width="1000" height="{hh}" loading="lazy"></figure>' for i,(f,hh,a) in enumerate(zip(['sala','consultorios','corredor'],[1333,1770,1770],t['alt_sp'])))
+    sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-{big}.webp {big}w" sizes="(min-width:960px) 340px, 90vw" alt="{e(a)}" width="{big}" height="{hh}" loading="lazy"></figure>' for i,(f,big,hh,a) in enumerate(zip(['sala','recepcao'],[1000,1086],[1333,1448],[t['alt_sp'][0],t['alt_rec']])))
     steps = ''.join(f'<div class="step" data-r><span class="serif sn" aria-hidden="true">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
     ids = ['tratamentos','sobre','como','onde']
     nav = ''.join(f'<a href="#{i}">{e(n)}</a>' for i,n in zip(ids,t['nav']))
@@ -231,7 +231,7 @@ def page(k):
 </div>
 </section>
 <section id="onde" class="wh wrap">
-<div class="whp zoom" data-r><img src="{A}recepcao-1086.webp" srcset="{A}recepcao-600.webp 600w, {A}recepcao-1086.webp 1086w" sizes="(min-width:960px) 460px, 90vw" alt="{e(t['alt_rec'])}" width="1086" height="1448" loading="lazy"></div>
+<div class="whp zoom" data-r><img src="{A}bianca-sentada-600.webp" srcset="{A}bianca-sentada-600.webp 600w, {A}bianca-sentada-1000.webp 1000w" sizes="(min-width:960px) 460px, 90vw" alt="{e(t['alt_ab'])}" width="1000" height="1500" loading="lazy"></div>
 <div class="wht" data-r><p class="ey">{e(t['ey_wh'])}</p>{h(t['h_wh'])}
 <dl><div><dt>{e(t['l_addr'])}</dt><dd>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</dd></div><div><dt>{e(t['l_hours'])}</dt><dd>{e(t['hours'][0])}<br>{e(t['hours'][1])}</dd></div><div><dt>WhatsApp</dt><dd><a href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>(21) 97874-5145</a></dd></div></dl>
 <div class="lk"><a class="lnk" href="{MAPS}" target="_blank" rel="noopener">{e(t['dir'])}</a><a class="lnk" href="{IG}" target="_blank" rel="noopener">Instagram</a></div></div>
