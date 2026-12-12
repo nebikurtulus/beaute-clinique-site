@@ -9,88 +9,136 @@ IG = 'https://www.instagram.com/beaute.cliniquerj/'
 T = {
  'pt': dict(path='/', lang='pt-BR', name='Português',
   title='Beauté Clinique | Estética Regenerativa na Tijuca, Rio de Janeiro',
-  desc='Protocolos personalizados para rosto, corpo e cabelo na Tijuca. Atendimento individual. Agende sua avaliação pelo WhatsApp.',
+  desc='Estética facial, harmonização facial e estética corporal na Tijuca. Atendimento individual com Bianca Rodrigues. Agende sua avaliação pelo WhatsApp.',
   nav=['Tratamentos','Sobre','Como funciona','Onde estamos'], cta_short='Agendar avaliação',
   ey_hero='Estética regenerativa · Tijuca, Rio de Janeiro',
   h1=('O cuidado que respeita a sua','essência.'),
-  lead='Protocolos personalizados para rosto, corpo e cabelo, com atendimento individual da Bianca Rodrigues.',
+  lead='Protocolos personalizados para rosto e corpo, com atendimento individual da Bianca Rodrigues.',
   cta='Agendar pelo WhatsApp', see='Ver tratamentos',
-  st=[('61 avaliações no Google',), ('1 a 1','Atendimento individual'), ('Seg–Sáb','9h às 20h · Tijuca')],
-  mq=['Microagulhamento','Peeling químico','Ultrassom microfocado','Limpeza de pele','Drenagem linfática','Massagem modeladora','Massagem relaxante','Terapia capilar'],
+  st=[('61 avaliações no Google',), ('1 a 1','Atendimento individual'), ('Seg–Sáb','Tijuca · Rio de Janeiro')],
+  mq=['Microagulhamento','Skinbooster','Botox','Bioestimulador de colágeno','Ultrassom microfocado','Fotona 4D','Drenagem linfática','Criolipólise'],
   ey_tr='Tratamentos', h_tr=('O que você quer','cuidar?'),
   p_tr='Cada pele, cada corpo e cada rotina pedem um caminho diferente. Na avaliação, montamos juntas o protocolo ideal para você.',
+  tap='Toque em um tratamento para falar com a Bianca pelo WhatsApp.',
   ask='Perguntar sobre um tratamento',
-  rows=[('Rosto','Microagulhamento · Peeling químico · Ultrassom microfocado · Limpeza de pele'),('Corpo','Drenagem linfática · Massagem modeladora · Massagem relaxante'),('Cabelo','Terapia capilar')],
+  groups=[('Estética Facial',['Limpeza facial','PDRN','Microagulhamento','Peeling químico','Peeling de diamante','Radiofrequência facial','Skinbooster','Exossomos','Drenagem facial']),
+          ('Harmonização Facial',['Botox','Bioestimulador de colágeno','Lipo de papada','Preenchimento facial','Ultrassom microfocado','Fotona 4D']),
+          ('Estética Corporal',['Massagem modeladora','Drenagem linfática','Drenagem pós-operatória','Tratamento para gordura localizada','Tratamento para controle de peso','Tratamento para flacidez','Tratamento para celulite','Criolipólise','Ultrassom macrofocado'])],
   ey_ab='Quem cuida de você', quote='“Seu rosto merece um plano, não apenas um procedimento.”',
   bio='A Beauté Clinique nasceu de um sonho da Bianca: criar um espaço onde cuidar de si seja leve, acolhedor e sem pressa. Aqui, cada atendimento começa com uma conversa e um plano feito para você, não com um procedimento pronto. A Bianca acompanha de perto cada etapa, do início ao fim.',
   role='Fundadora',
+  ey_sp='Nosso espaço', h_sp=('Um espaço pensado','para você'), p_sp='Salas reservadas, ambiente calmo e atendimento sem pressa, na Tijuca.',
+  alt_sp=['Sala de atendimento da Beauté Clinique','Corredor dos consultórios','Corredor da clínica'],
   ey_how='Como funciona', h_how=('Três passos,','no seu tempo'), start='Começar pela avaliação',
   steps=[('Avaliação','Conversamos sobre seus objetivos e avaliamos sua pele com calma.'),('Plano personalizado','Um protocolo pensado para você, com valores e número de sessões.'),('Acompanhamento','Acompanhamos sua evolução a cada sessão.')],
   rev='“Atendimento maravilhoso, ambiente acolhedor e profissionais super capacitadas.”', rev_by='Avaliação de cliente no Google', rev_all='Ver todas no Google', rev_n='61 avaliações no Google',
   ey_pr='Valores', h_pr=('Quanto','custa?'),
   p_pr='Cada protocolo é montado depois da avaliação, de acordo com o que você precisa. Mande uma mensagem e receba os valores pelo WhatsApp.', cta_pr='Consultar valores',
   ey_wh='Onde estamos', h_wh=('Na Tijuca,','perto de você'),
-  l_addr='Endereço', l_hours='Horário', hours='Segunda a sábado · 9h às 20h', hours2=('Segunda a sábado','9h às 20h'),
+  l_addr='Endereço', l_hours='Horário', hours=('Seg a sex · 9h às 20h','Sábado · 9h às 14h'),
   dir='Como chegar', h_end=('Vamos cuidar','de você?'), p_end='Agende sua avaliação. Respondemos pelo WhatsApp.',
   alt_hero='Bianca Rodrigues, fundadora da Beauté Clinique', alt_ab='Bianca Rodrigues na Beauté Clinique', alt_rec='Recepção da Beauté Clinique',
-  wa='Olá! Vi o site e quero agendar uma avaliação.', wa_pr='Olá! Vi o site e gostaria de saber os valores.', wa_tr='Olá! Vi o site e quero saber mais sobre os tratamentos de {}.', wa_ask='Olá! Vi o site e tenho uma dúvida sobre um tratamento.',
-  by='Site por', sug='', skip='Ir para o conteúdo', langl='Idioma'),
+  wa='Olá! Vi o site e quero agendar uma avaliação.', wa_pr='Olá! Vi o site e gostaria de saber os valores.', wa_sv='Olá! Vi o site e tenho interesse em {}.', wa_ask='Olá! Vi o site e tenho uma dúvida sobre um tratamento.',
+  by='Site por', skip='Ir para o conteúdo', langl='Idioma'),
  'en': dict(path='/en/', lang='en', name='English',
   title='Beauté Clinique | Regenerative Aesthetics in Tijuca, Rio de Janeiro',
-  desc='Personalized face, body and hair treatments in Tijuca, Rio de Janeiro. One-to-one care. Book your consultation on WhatsApp.',
+  desc='Facial aesthetics, facial harmonization and body treatments in Tijuca, Rio de Janeiro. One-to-one care with Bianca Rodrigues. Book your consultation on WhatsApp.',
   nav=['Treatments','About','How it works','Find us'], cta_short='Book a consultation',
   ey_hero='Regenerative aesthetics · Tijuca, Rio de Janeiro',
   h1=('Care that respects your','essence.'),
-  lead='Personalized treatment plans for face, body and hair, with one-to-one care from Bianca Rodrigues.',
+  lead='Personalized treatment plans for face and body, with one-to-one care from Bianca Rodrigues.',
   cta='Book on WhatsApp', see='See treatments',
-  st=[('61 reviews on Google',), ('1 to 1','Individual care'), ('Mon–Sat','9am to 8pm · Tijuca')],
-  mq=['Microneedling','Chemical peel','Micro-focused ultrasound','Deep skin cleansing','Lymphatic drainage','Sculpting massage','Relaxing massage','Hair therapy'],
+  st=[('61 reviews on Google',), ('1 to 1','Individual care'), ('Mon–Sat','Tijuca · Rio de Janeiro')],
+  mq=['Microneedling','Skinbooster','Botox','Collagen biostimulator','Micro-focused ultrasound','Fotona 4D','Lymphatic drainage','Cryolipolysis'],
   ey_tr='Treatments', h_tr=('What would you like to','care for?'),
   p_tr='Every skin, every body and every routine calls for a different path. At your consultation, we build the right plan for you together.',
+  tap='Tap a treatment to message Bianca on WhatsApp.',
   ask='Ask about a treatment',
-  rows=[('Face','Microneedling · Chemical peel · Micro-focused ultrasound · Deep skin cleansing'),('Body','Lymphatic drainage · Sculpting massage · Relaxing massage'),('Hair','Hair therapy')],
+  groups=[('Facial aesthetics',['Deep facial cleansing','PDRN','Microneedling','Chemical peel','Diamond peel','Facial radiofrequency','Skinbooster','Exosomes','Facial lymphatic drainage']),
+          ('Facial harmonization',['Botox','Collagen biostimulator','Double chin reduction','Dermal fillers','Micro-focused ultrasound','Fotona 4D']),
+          ('Body aesthetics',['Sculpting massage','Lymphatic drainage','Post-surgery lymphatic drainage','Localized fat treatment','Weight management treatment','Skin laxity treatment','Cellulite treatment','Cryolipolysis','Macro-focused ultrasound'])],
   ey_ab='Who takes care of you', quote='“Your face deserves a plan, not just a procedure.”',
   bio='Beauté Clinique was born from Bianca’s dream: a place where taking care of yourself feels light, welcoming and unhurried. Here, every visit starts with a conversation and a plan made for you, not a ready-made procedure. Bianca follows each step closely, from start to finish.',
   role='Founder',
+  ey_sp='Our space', h_sp=('A space designed','for you'), p_sp='Private treatment rooms, a calm setting and unhurried care, in Tijuca.',
+  alt_sp=['Treatment room at Beauté Clinique','Hallway to the treatment rooms','Clinic hallway'],
   ey_how='How it works', h_how=('Three steps,','at your pace'), start='Start with a consultation',
   steps=[('Consultation','We talk about your goals and take the time to assess your skin.'),('Personalized plan','A plan designed for you, with prices and number of sessions.'),('Follow-up','We follow your progress at every session.')],
   rev='“Atendimento maravilhoso, ambiente acolhedor e profissionais super capacitadas.”', rev_by='Client review on Google (in Portuguese)', rev_all='See all on Google', rev_n='61 reviews on Google',
   ey_pr='Prices', h_pr=('How much does it','cost?'),
   p_pr='Each plan is built after your consultation, according to what you need. Send a message and get the prices on WhatsApp.', cta_pr='Ask for prices',
   ey_wh='Find us', h_wh=('In Tijuca,','close to you'),
-  l_addr='Address', l_hours='Hours', hours='Monday to Saturday · 9am to 8pm', hours2=('Monday to Saturday','9am to 8pm'),
+  l_addr='Address', l_hours='Hours', hours=('Mon–Fri · 9am to 8pm','Saturday · 9am to 2pm'),
   dir='Get directions', h_end=('Shall we take care','of you?'), p_end='Book your consultation. We reply on WhatsApp.',
   alt_hero='Bianca Rodrigues, founder of Beauté Clinique', alt_ab='Bianca Rodrigues at Beauté Clinique', alt_rec='Beauté Clinique reception',
-  wa='Hello! I saw the website and would like to book a consultation.', wa_pr='Hello! I saw the website and would like to know the prices.', wa_tr='Hello! I saw the website and would like to know more about the {} treatments.', wa_ask='Hello! I saw the website and have a question about a treatment.',
-  by='Website by', sug='View this page in English?', skip='Skip to content', langl='Language'),
+  wa='Hello! I saw the website and would like to book a consultation.', wa_pr='Hello! I saw the website and would like to know the prices.', wa_sv='Hello! I saw the website and I’m interested in {}.', wa_ask='Hello! I saw the website and have a question about a treatment.',
+  by='Website by', skip='Skip to content', langl='Language'),
  'es': dict(path='/es/', lang='es', name='Español',
   title='Beauté Clinique | Estética Regenerativa en Tijuca, Río de Janeiro',
-  desc='Tratamientos personalizados para rostro, cuerpo y cabello en Tijuca, Río de Janeiro. Atención individual. Reserva tu evaluación por WhatsApp.',
+  desc='Estética facial, armonización facial y estética corporal en Tijuca, Río de Janeiro. Atención individual con Bianca Rodrigues. Reserva tu evaluación por WhatsApp.',
   nav=['Tratamientos','Sobre','Cómo funciona','Dónde estamos'], cta_short='Reservar evaluación',
   ey_hero='Estética regenerativa · Tijuca, Río de Janeiro',
   h1=('El cuidado que respeta tu','esencia.'),
-  lead='Protocolos personalizados para rostro, cuerpo y cabello, con la atención individual de Bianca Rodrigues.',
+  lead='Protocolos personalizados para rostro y cuerpo, con la atención individual de Bianca Rodrigues.',
   cta='Reservar por WhatsApp', see='Ver tratamientos',
-  st=[('61 reseñas en Google',), ('1 a 1','Atención individual'), ('Lun–Sáb','9h a 20h · Tijuca')],
-  mq=['Microagujas','Peeling químico','Ultrasonido microfocalizado','Limpieza facial','Drenaje linfático','Masaje modelador','Masaje relajante','Terapia capilar'],
+  st=[('61 reseñas en Google',), ('1 a 1','Atención individual'), ('Lun–Sáb','Tijuca · Río de Janeiro')],
+  mq=['Microagujas','Skinbooster','Bótox','Bioestimulador de colágeno','Ultrasonido microfocalizado','Fotona 4D','Drenaje linfático','Criolipólisis'],
   ey_tr='Tratamientos', h_tr=('¿Qué quieres','cuidar?'),
   p_tr='Cada piel, cada cuerpo y cada rutina piden un camino distinto. En la evaluación, armamos juntas el protocolo ideal para ti.',
+  tap='Toca un tratamiento para escribirle a Bianca por WhatsApp.',
   ask='Preguntar por un tratamiento',
-  rows=[('Rostro','Microagujas · Peeling químico · Ultrasonido microfocalizado · Limpieza facial'),('Cuerpo','Drenaje linfático · Masaje modelador · Masaje relajante'),('Cabello','Terapia capilar')],
+  groups=[('Estética facial',['Limpieza facial','PDRN','Microagujas','Peeling químico','Peeling de diamante','Radiofrecuencia facial','Skinbooster','Exosomas','Drenaje facial']),
+          ('Armonización facial',['Bótox','Bioestimulador de colágeno','Reducción de papada','Relleno facial','Ultrasonido microfocalizado','Fotona 4D']),
+          ('Estética corporal',['Masaje modelador','Drenaje linfático','Drenaje postoperatorio','Tratamiento para grasa localizada','Tratamiento para control de peso','Tratamiento para flacidez','Tratamiento para celulitis','Criolipólisis','Ultrasonido macrofocalizado'])],
   ey_ab='Quién te cuida', quote='“Tu rostro merece un plan, no solo un procedimiento.”',
   bio='Beauté Clinique nació de un sueño de Bianca: crear un espacio donde cuidarse sea ligero, acogedor y sin prisa. Aquí, cada atención empieza con una conversación y un plan hecho para ti, no con un procedimiento estándar. Bianca acompaña de cerca cada etapa, de principio a fin.',
   role='Fundadora',
+  ey_sp='Nuestro espacio', h_sp=('Un espacio pensado','para ti'), p_sp='Salas privadas, un ambiente tranquilo y atención sin prisa, en Tijuca.',
+  alt_sp=['Sala de atención de Beauté Clinique','Pasillo de los consultorios','Pasillo de la clínica'],
   ey_how='Cómo funciona', h_how=('Tres pasos,','a tu ritmo'), start='Empezar por la evaluación',
   steps=[('Evaluación','Conversamos sobre tus objetivos y evaluamos tu piel con calma.'),('Plan personalizado','Un protocolo pensado para ti, con precios y número de sesiones.'),('Seguimiento','Acompañamos tu evolución en cada sesión.')],
   rev='“Atendimento maravilhoso, ambiente acolhedor e profissionais super capacitadas.”', rev_by='Reseña de una clienta en Google (en portugués)', rev_all='Ver todas en Google', rev_n='61 reseñas en Google',
   ey_pr='Precios', h_pr=('¿Cuánto','cuesta?'),
   p_pr='Cada protocolo se arma después de la evaluación, según lo que necesitas. Envía un mensaje y recibe los precios por WhatsApp.', cta_pr='Consultar precios',
   ey_wh='Dónde estamos', h_wh=('En Tijuca,','cerca de ti'),
-  l_addr='Dirección', l_hours='Horario', hours='Lunes a sábado · 9h a 20h', hours2=('Lunes a sábado','9h a 20h'),
+  l_addr='Dirección', l_hours='Horario', hours=('Lun a vie · 9h a 20h','Sábado · 9h a 14h'),
   dir='Cómo llegar', h_end=('¿Te cuidamos','a ti?'), p_end='Reserva tu evaluación. Respondemos por WhatsApp.',
   alt_hero='Bianca Rodrigues, fundadora de Beauté Clinique', alt_ab='Bianca Rodrigues en Beauté Clinique', alt_rec='Recepción de Beauté Clinique',
-  wa='¡Hola! Vi el sitio web y quiero reservar una evaluación.', wa_pr='¡Hola! Vi el sitio web y me gustaría saber los precios.', wa_tr='¡Hola! Vi el sitio web y quiero saber más sobre los tratamientos de {}.', wa_ask='¡Hola! Vi el sitio web y tengo una duda sobre un tratamiento.',
-  by='Sitio por', sug='¿Ver esta página en español?', skip='Ir al contenido', langl='Idioma'),
+  wa='¡Hola! Vi el sitio web y quiero reservar una evaluación.', wa_pr='¡Hola! Vi el sitio web y me gustaría saber los precios.', wa_sv='¡Hola! Vi el sitio web y me interesa: {}.', wa_ask='¡Hola! Vi el sitio web y tengo una duda sobre un tratamiento.',
+  by='Sitio por', skip='Ir al contenido', langl='Idioma'),
+ 'fr': dict(path='/fr/', lang='fr', name='Français',
+  title='Beauté Clinique | Esthétique régénérative à Tijuca, Rio de Janeiro',
+  desc='Esthétique du visage, harmonisation du visage et soins du corps à Tijuca, Rio de Janeiro. Accompagnement individuel avec Bianca Rodrigues. Prenez rendez-vous sur WhatsApp.',
+  nav=['Soins','À propos','Comment ça marche','Nous trouver'], cta_short='Prendre rendez-vous',
+  ey_hero='Esthétique régénérative · Tijuca, Rio de Janeiro',
+  h1=('Des soins qui respectent votre','essence.'),
+  lead='Des protocoles personnalisés pour le visage et le corps, avec l’accompagnement individuel de Bianca Rodrigues.',
+  cta='Réserver sur WhatsApp', see='Voir les soins',
+  st=[('61 avis sur Google',), ('1 à 1','Accompagnement individuel'), ('Lun–Sam','Tijuca · Rio de Janeiro')],
+  mq=['Microneedling','Skinbooster','Botox','Biostimulateur de collagène','Ultrasons microfocalisés','Fotona 4D','Drainage lymphatique','Cryolipolyse'],
+  ey_tr='Soins', h_tr=('De quoi voulez-vous','prendre soin ?'),
+  p_tr='Chaque peau, chaque corps et chaque routine demandent un chemin différent. Lors de la consultation, nous construisons ensemble le protocole idéal pour vous.',
+  tap='Touchez un soin pour écrire à Bianca sur WhatsApp.',
+  ask='Poser une question sur un soin',
+  groups=[('Esthétique du visage',['Nettoyage de peau','PDRN','Microneedling','Peeling chimique','Peeling au diamant','Radiofréquence visage','Skinbooster','Exosomes','Drainage lymphatique du visage']),
+          ('Harmonisation du visage',['Botox','Biostimulateur de collagène','Réduction du double menton','Comblement du visage','Ultrasons microfocalisés','Fotona 4D']),
+          ('Esthétique du corps',['Massage remodelant','Drainage lymphatique','Drainage post-opératoire','Traitement de la graisse localisée','Accompagnement du contrôle du poids','Traitement du relâchement cutané','Traitement de la cellulite','Cryolipolyse','Ultrasons macrofocalisés'])],
+  ey_ab='Qui prend soin de vous', quote='« Votre visage mérite un plan, pas seulement un acte. »',
+  bio='Beauté Clinique est née d’un rêve de Bianca : créer un lieu où prendre soin de soi est léger, chaleureux et sans précipitation. Ici, chaque rendez-vous commence par une conversation et un plan conçu pour vous, pas par un acte tout prêt. Bianca suit de près chaque étape, du début à la fin.',
+  role='Fondatrice',
+  ey_sp='Notre espace', h_sp=('Un lieu pensé','pour vous'), p_sp='Des salles privées, une ambiance calme et des soins sans précipitation, à Tijuca.',
+  alt_sp=['Salle de soins de Beauté Clinique','Couloir des cabinets','Couloir de la clinique'],
+  ey_how='Comment ça marche', h_how=('Trois étapes,','à votre rythme'), start='Commencer par la consultation',
+  steps=[('Consultation','Nous parlons de vos objectifs et évaluons votre peau en prenant le temps.'),('Plan personnalisé','Un protocole pensé pour vous, avec les tarifs et le nombre de séances.'),('Suivi','Nous suivons votre évolution à chaque séance.')],
+  rev='“Atendimento maravilhoso, ambiente acolhedor e profissionais super capacitadas.”', rev_by='Avis d’une cliente sur Google (en portugais)', rev_all='Voir tous les avis sur Google', rev_n='61 avis sur Google',
+  ey_pr='Tarifs', h_pr=('Combien','ça coûte ?'),
+  p_pr='Chaque protocole est établi après la consultation, selon vos besoins. Envoyez un message et recevez les tarifs sur WhatsApp.', cta_pr='Demander les tarifs',
+  ey_wh='Nous trouver', h_wh=('À Tijuca,','près de chez vous'),
+  l_addr='Adresse', l_hours='Horaires', hours=('Lun–ven · 9h à 20h','Samedi · 9h à 14h'),
+  dir='Itinéraire', h_end=('Et si nous prenions','soin de vous ?'), p_end='Prenez rendez-vous pour votre consultation. Nous répondons sur WhatsApp.',
+  alt_hero='Bianca Rodrigues, fondatrice de Beauté Clinique', alt_ab='Bianca Rodrigues à Beauté Clinique', alt_rec='Accueil de Beauté Clinique',
+  wa='Bonjour ! J’ai vu le site et je souhaite prendre rendez-vous pour une consultation.', wa_pr='Bonjour ! J’ai vu le site et j’aimerais connaître les tarifs.', wa_sv='Bonjour ! J’ai vu le site et j’aimerais en savoir plus sur : {}.', wa_ask='Bonjour ! J’ai vu le site et j’ai une question sur un soin.',
+  by='Site réalisé par', skip='Aller au contenu', langl='Langue'),
 }
 
 e = html.escape
@@ -105,11 +153,13 @@ def page(k):
     alts = ''.join(f'<link rel="alternate" hreflang="{T[x]["lang"]}" href="{DOMAIN}{T[x]["path"]}">' for x in T) + f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}/">'
     langs = ''.join(f'<a href="{T[x]["path"]}" lang="{T[x]["lang"]}" hreflang="{T[x]["lang"]}"{CUR if x==k else ""} title="{T[x]["name"]}">{x.upper()}</a>' for x in T)
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
-    rows = ''.join(f'<a class="row" data-r href="{e(wa(t["wa_tr"].format(n.lower())))}" target="_blank" rel="noopener" data-wa><span class="n">0{i+1}</span><span class="rt"><span class="serif rn">{e(n)}</span><span class="rd">{e(d)}</span></span><b>{ARROW}</b></a>' for i,(n,d) in enumerate(t['rows']))
+    def chips(lst): return ''.join(f'<li><a class="chip" href="{e(wa(t["wa_sv"].format(x)))}" target="_blank" rel="noopener" data-wa>{e(x)}{ARROW}</a></li>' for x in lst)
+    rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul></div></div>' for i,(n,lst) in enumerate(t['groups']))
+    sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-1000.webp 1000w" sizes="(min-width:960px) 300px, 45vw" alt="{e(a)}" width="1000" height="{hh}" loading="lazy"></figure>' for i,(f,hh,a) in enumerate(zip(['sala','consultorios','corredor'],[1333,1770,1770],t['alt_sp'])))
     steps = ''.join(f'<div class="step" data-r><span class="serif sn" aria-hidden="true">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
     ids = ['tratamentos','sobre','como','onde']
     nav = ''.join(f'<a href="#{i}">{e(n)}</a>' for i,n in zip(ids,t['nav']))
-    ld = '{"@context":"https://schema.org","@type":"BeautySalon","name":"Beauté Clinique Estética Regenerativa","url":"%s%s","image":"%s/assets/og.jpg","telephone":"+55 21 97874-5145","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 297 - sala 205","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-051","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.9235249,"longitude":-43.2310891},"sameAs":["%s"]}' % (DOMAIN, t['path'], DOMAIN, IG)
+    ld = '{"@context":"https://schema.org","@type":"BeautySalon","name":"Beauté Clinique Estética Regenerativa","url":"%s%s","image":"%s/assets/og.jpg","telephone":"+55 21 97874-5145","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 297 - sala 205","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-051","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.9235249,"longitude":-43.2310891},"openingHours":["Mo-Fr 09:00-20:00","Sa 09:00-14:00"],"sameAs":["%s"]}' % (DOMAIN, t['path'], DOMAIN, IG)
     return f'''<!doctype html>
 <html lang="{t['lang']}">
 <head>
@@ -130,7 +180,6 @@ def page(k):
 </head>
 <body>
 <a class="skip" href="#main">{e(t['skip'])}</a>
-<div class="sug" id="sug" role="region" aria-label="{e(t['langl'])}" hidden></div>
 <header class="hd wrap">
 <a class="logo" href="{t['path']}" aria-label="Beauté Clinique"><img src="{A}monograma.svg" alt="" width="32" height="60"><img src="{A}wordmark.svg" alt="" width="212" height="28"></a>
 <nav class="nav" aria-label="Menu">{nav}</nav>
@@ -157,7 +206,7 @@ def page(k):
 </section>
 <div class="mq" aria-hidden="true"><div class="serif">{mq}{mq}</div></div>
 <section id="tratamentos" class="tr wrap">
-<div class="trh" data-r><p class="ey">{e(t['ey_tr'])}</p>{h(t['h_tr'])}<p class="body">{e(t['p_tr'])}</p><a class="lnk" href="{e(wa(t['wa_ask']))}" target="_blank" rel="noopener" data-wa>{e(t['ask'])}</a></div>
+<div class="trh" data-r><p class="ey">{e(t['ey_tr'])}</p>{h(t['h_tr'])}<p class="body">{e(t['p_tr'])}</p><p class="tap">{e(t['tap'])}</p><a class="lnk" href="{e(wa(t['wa_ask']))}" target="_blank" rel="noopener" data-wa>{e(t['ask'])}</a></div>
 <div class="rows">{rows}</div>
 </section>
 <section id="sobre" class="ab">
@@ -166,6 +215,10 @@ def page(k):
 <div class="abt" data-r><p class="ey">{e(t['ey_ab'])}</p><p class="serif quote">{e(t['quote'])}</p><p class="body">{e(t['bio'])}</p>
 <div class="sig"><img src="{A}monograma.svg" alt="" width="30" height="56"><div><span class="serif">Bianca Rodrigues</span><span class="role">{e(t['role'])}</span></div></div></div>
 </div>
+</section>
+<section class="sp wrap">
+<div class="sph" data-r><p class="ey">{e(t['ey_sp'])}</p>{h(t['h_sp'])}<p class="body">{e(t['p_sp'])}</p></div>
+<div class="spg">{sp}</div>
 </section>
 <section id="como" class="how wrap">
 <div class="howh" data-r><div><p class="ey">{e(t['ey_how'])}</p>{h(t['h_how'])}</div><a class="lnk" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['start'])}</a></div>
@@ -180,7 +233,7 @@ def page(k):
 <section id="onde" class="wh wrap">
 <div class="whp zoom" data-r><img src="{A}recepcao-1086.webp" srcset="{A}recepcao-600.webp 600w, {A}recepcao-1086.webp 1086w" sizes="(min-width:960px) 460px, 90vw" alt="{e(t['alt_rec'])}" width="1086" height="1448" loading="lazy"></div>
 <div class="wht" data-r><p class="ey">{e(t['ey_wh'])}</p>{h(t['h_wh'])}
-<dl><div><dt>{e(t['l_addr'])}</dt><dd>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</dd></div><div><dt>{e(t['l_hours'])}</dt><dd>{e(t['hours'])}</dd></div><div><dt>WhatsApp</dt><dd><a href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>(21) 97874-5145</a></dd></div></dl>
+<dl><div><dt>{e(t['l_addr'])}</dt><dd>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</dd></div><div><dt>{e(t['l_hours'])}</dt><dd>{e(t['hours'][0])}<br>{e(t['hours'][1])}</dd></div><div><dt>WhatsApp</dt><dd><a href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>(21) 97874-5145</a></dd></div></dl>
 <div class="lk"><a class="lnk" href="{MAPS}" target="_blank" rel="noopener">{e(t['dir'])}</a><a class="lnk" href="{IG}" target="_blank" rel="noopener">Instagram</a></div></div>
 </section>
 <section class="end">
@@ -191,12 +244,11 @@ def page(k):
 <footer class="ft">
 <div class="wrap">
 <div class="ftt"><div class="logo"><img src="{A}monograma.svg" alt="" width="36" height="68"><img src="{A}wordmark-claro.svg" alt="Beauté Clinique" width="240" height="31"></div>
-<div class="ftc"><p>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</p><p>(21) 97874-5145<br><a href="{IG}" target="_blank" rel="noopener">@beaute.cliniquerj</a></p><p>{e(t['hours2'][0])}<br>{e(t['hours2'][1])}</p></div></div>
+<div class="ftc"><p>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</p><p>(21) 97874-5145<br><a href="{IG}" target="_blank" rel="noopener">@beaute.cliniquerj</a></p><p>{e(t['hours'][0])}<br>{e(t['hours'][1])}</p></div></div>
 <div class="ftb"><p>Beauté Clinique Estética Regenerativa · CNPJ 49.693.113/0001-09</p><p>{e(t['by'])} <a href="https://sparehourlabs.com" target="_blank" rel="noopener">Spare Hour Labs</a></p></div>
 </div>
 </footer>
 <div class="bar" role="region" aria-label="WhatsApp"><a class="btn" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta'])}<i>{ARROW}</i></a></div>
-<script>window.BC={{k:"{k}",sug:{{en:["{T['en']['sug']}","/en/","English"],es:["{T['es']['sug']}","/es/","Español"]}}}}</script>
 <script src="{A}site.js" defer></script>
 </body>
 </html>'''

@@ -13,14 +13,4 @@
     new IntersectionObserver(function(es){past=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;upd();}).observe(hero);
     new IntersectionObserver(function(es){atEnd=es[0].isIntersecting;upd();},{threshold:.35}).observe(end);
   }
-  // language suggestion (no redirect)
-  try{
-    var bc=window.BC,l=(navigator.language||'').slice(0,2).toLowerCase(),s=d.getElementById('sug');
-    if(bc&&s&&bc.sug[l]&&bc.k!==l&&!sessionStorage.getItem('bc-sug')){
-      var a=d.createElement('a');a.href=bc.sug[l][1];a.textContent=bc.sug[l][0];a.lang=l;
-      var b=d.createElement('button');b.type='button';b.setAttribute('aria-label','× '+(l==='en'?'Close':'Cerrar'));b.textContent='×';
-      b.onclick=function(){s.hidden=true;try{sessionStorage.setItem('bc-sug','1');}catch(e){}};
-      s.appendChild(a);s.appendChild(b);s.hidden=false;
-    }
-  }catch(e){}
 })();
