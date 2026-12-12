@@ -63,7 +63,7 @@ h2.serif{font-size:clamp(36px,4.3vw,62px);line-height:1.04}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;animation:kb 2.4s var(--ease) both}
 .badge{position:absolute;right:-18px;bottom:-34px;width:112px;height:112px;border-radius:50%;background:var(--bg);display:grid;place-items:center;box-shadow:0 10px 30px rgba(59,36,32,.14)}
 .badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 26s linear infinite}
-.badge text{font-family:Jost,sans-serif;font-size:10.5px;letter-spacing:3.6px;fill:var(--ink)}
+.badge text{font-family:Jost,sans-serif;font-size:10px;letter-spacing:0;fill:var(--ink)}
 .badge img{width:30px;position:relative}
 
 /* marquee */

@@ -1,8 +1,11 @@
-import os, shutil, html, urllib.parse
+import os, shutil, html, urllib.parse, hashlib
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, 'dist')
 DOMAIN = 'https://beauteclinique.net.br'
 WA = '5521978745145'
+def ver(f):
+    return hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f),'rb').read()).hexdigest()[:8]
+VCSS, VJS = ver('site.css'), ver('site.js')
 MAPS = 'https://g.page/r/CSmRhG-M6q4PEAE'
 IG = 'https://www.instagram.com/beaute.cliniquerj/'
 BOOK = 'https://www.simplesagenda.com.br/agendamento_m.php?id=83e20d879d9eba338ca64aa9b9cc1bf0'
@@ -182,7 +185,7 @@ def page(k):
 <link rel="icon" href="{A}favicon.svg" type="image/svg+xml">
 <link rel="preload" href="{A}fonts/newsreader-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="{A}bianca-hero-700.webp" imagesrcset="{A}bianca-hero-700.webp 700w, {A}bianca-hero-1100.webp 1100w" imagesizes="(min-width:960px) 520px, 86vw">
-<link rel="stylesheet" href="{A}site.css">
+<link rel="stylesheet" href="{A}site.css?v={VCSS}">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -209,7 +212,7 @@ def page(k):
 <div class="hv up d2">
 <div class="frame"></div>
 <div class="arch"><img src="{A}bianca-hero-700.webp" srcset="{A}bianca-hero-700.webp 700w, {A}bianca-hero-1100.webp 1100w" sizes="(min-width:960px) 520px, 86vw" alt="{e(t['alt_hero'])}" width="1100" height="1650" fetchpriority="high"></div>
-<div class="badge" aria-hidden="true"><svg viewBox="0 0 148 148"><defs><path id="c" d="M74 74m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#c">ESTÉTICA REGENERATIVA · TIJUCA · RIO DE JANEIRO ·</textPath></text></svg><img src="{A}diamante.svg" alt="" width="34" height="28"></div>
+<div class="badge" aria-hidden="true"><svg viewBox="0 0 148 148"><defs><path id="c" d="M74 74m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#c" textLength="348" lengthAdjust="spacing">ESTÉTICA REGENERATIVA · TIJUCA · RIO DE JANEIRO ·</textPath></text></svg><img src="{A}diamante.svg" alt="" width="34" height="28"></div>
 </div>
 </section>
 <div class="mq" aria-hidden="true"><div class="serif">{mq}{mq}</div></div>
@@ -257,7 +260,7 @@ def page(k):
 </div>
 </footer>
 <div class="bar" role="region" aria-label="WhatsApp"><a class="btn" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta'])}<i>{ARROW}</i></a></div>
-<script src="{A}site.js" defer></script>
+<script src="{A}site.js?v={VJS}" defer></script>
 </body>
 </html>'''
 
