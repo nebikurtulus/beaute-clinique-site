@@ -5,6 +5,7 @@ DOMAIN = 'https://beauteclinique.net.br'
 WA = '5521978745145'
 MAPS = 'https://g.page/r/CSmRhG-M6q4PEAE'
 IG = 'https://www.instagram.com/beaute.cliniquerj/'
+BOOK = 'https://www.simplesagenda.com.br/agendamento_m.php?id=83e20d879d9eba338ca64aa9b9cc1bf0'
 
 T = {
  'pt': dict(path='/', lang='pt-BR', name='Português',
@@ -39,6 +40,7 @@ T = {
   dir='Como chegar', h_end=('Vamos cuidar','de você?'), p_end='Agende sua avaliação. Respondemos pelo WhatsApp.',
   alt_hero='Bianca Rodrigues, fundadora da Beauté Clinique', alt_ab='Bianca Rodrigues na Beauté Clinique', alt_rec='Recepção da Beauté Clinique',
   wa='Olá! Vi o site e quero agendar uma avaliação.', wa_pr='Olá! Vi o site e gostaria de saber os valores.', wa_sv='Olá! Vi o site e tenho interesse em {}.', wa_ask='Olá! Vi o site e tenho uma dúvida sobre um tratamento.',
+  book='Agendar online', l_book='Agenda online', book2='Escolher horário',
   by='Site por', skip='Ir para o conteúdo', langl='Idioma'),
  'en': dict(path='/en/', lang='en', name='English',
   title='Beauté Clinique | Regenerative Aesthetics in Tijuca, Rio de Janeiro',
@@ -72,6 +74,7 @@ T = {
   dir='Get directions', h_end=('Shall we take care','of you?'), p_end='Book your consultation. We reply on WhatsApp.',
   alt_hero='Bianca Rodrigues, founder of Beauté Clinique', alt_ab='Bianca Rodrigues at Beauté Clinique', alt_rec='Beauté Clinique reception',
   wa='Hello! I saw the website and would like to book a consultation.', wa_pr='Hello! I saw the website and would like to know the prices.', wa_sv='Hello! I saw the website and I’m interested in {}.', wa_ask='Hello! I saw the website and have a question about a treatment.',
+  book='Book online', l_book='Online booking', book2='Pick a time (page in Portuguese)',
   by='Website by', skip='Skip to content', langl='Language'),
  'es': dict(path='/es/', lang='es', name='Español',
   title='Beauté Clinique | Estética Regenerativa en Tijuca, Río de Janeiro',
@@ -105,6 +108,7 @@ T = {
   dir='Cómo llegar', h_end=('¿Te cuidamos','a ti?'), p_end='Reserva tu evaluación. Respondemos por WhatsApp.',
   alt_hero='Bianca Rodrigues, fundadora de Beauté Clinique', alt_ab='Bianca Rodrigues en Beauté Clinique', alt_rec='Recepción de Beauté Clinique',
   wa='¡Hola! Vi el sitio web y quiero reservar una evaluación.', wa_pr='¡Hola! Vi el sitio web y me gustaría saber los precios.', wa_sv='¡Hola! Vi el sitio web y me interesa: {}.', wa_ask='¡Hola! Vi el sitio web y tengo una duda sobre un tratamiento.',
+  book='Reservar en línea', l_book='Reserva en línea', book2='Elegir horario (página en portugués)',
   by='Sitio por', skip='Ir al contenido', langl='Idioma'),
  'fr': dict(path='/fr/', lang='fr', name='Français',
   title='Beauté Clinique | Esthétique régénérative à Tijuca, Rio de Janeiro',
@@ -138,6 +142,7 @@ T = {
   dir='Itinéraire', h_end=('Et si nous prenions','soin de vous ?'), p_end='Prenez rendez-vous pour votre consultation. Nous répondons sur WhatsApp.',
   alt_hero='Bianca Rodrigues, fondatrice de Beauté Clinique', alt_ab='Bianca Rodrigues à Beauté Clinique', alt_rec='Accueil de Beauté Clinique',
   wa='Bonjour ! J’ai vu le site et je souhaite prendre rendez-vous pour une consultation.', wa_pr='Bonjour ! J’ai vu le site et j’aimerais connaître les tarifs.', wa_sv='Bonjour ! J’ai vu le site et j’aimerais en savoir plus sur : {}.', wa_ask='Bonjour ! J’ai vu le site et j’ai une question sur un soin.',
+  book='Réserver en ligne', l_book='Réservation en ligne', book2='Choisir un horaire (page en portugais)',
   by='Site réalisé par', skip='Aller au contenu', langl='Langue'),
 }
 
@@ -191,7 +196,7 @@ def page(k):
 <p class="ey up d1">{e(t['ey_hero'])}</p>
 {h(t['h1'],'h1','up d2')}
 <p class="lead up d3">{e(t['lead'])}</p>
-<div class="acts up d3">{btn(t['cta'], wa(t['wa']))}<a class="lnk plain" href="#tratamentos">{e(t['see'])}</a></div>
+<div class="acts up d3">{btn(t['cta'], wa(t['wa']))}<a class="lnk" href="{BOOK}" target="_blank" rel="noopener">{e(t['book'])}</a></div>
 <div class="stats up d4">
 <div><span class="serif big">5,0 <span class="stars" aria-hidden="true">★★★★★</span></span><span>{e(t['st'][0][0])}</span></div>
 <div><span class="serif big">{e(t['st'][1][0])}</span><span>{e(t['st'][1][1])}</span></div>
@@ -233,12 +238,12 @@ def page(k):
 <section id="onde" class="wh wrap">
 <div class="whp zoom" data-r><img src="{A}bianca-sentada-600.webp" srcset="{A}bianca-sentada-600.webp 600w, {A}bianca-sentada-1000.webp 1000w" sizes="(min-width:960px) 460px, 90vw" alt="{e(t['alt_ab'])}" width="1000" height="1500" loading="lazy"></div>
 <div class="wht" data-r><p class="ey">{e(t['ey_wh'])}</p>{h(t['h_wh'])}
-<dl><div><dt>{e(t['l_addr'])}</dt><dd>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</dd></div><div><dt>{e(t['l_hours'])}</dt><dd>{e(t['hours'][0])}<br>{e(t['hours'][1])}</dd></div><div><dt>WhatsApp</dt><dd><a href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>(21) 97874-5145</a></dd></div></dl>
+<dl><div><dt>{e(t['l_addr'])}</dt><dd>Rua Conde de Bonfim, 297 – sala 205<br>Tijuca, Rio de Janeiro</dd></div><div><dt>{e(t['l_hours'])}</dt><dd>{e(t['hours'][0])}<br>{e(t['hours'][1])}</dd></div><div><dt>{e(t['l_book'])}</dt><dd><a href="{BOOK}" target="_blank" rel="noopener">{e(t['book2'])}</a></dd></div><div><dt>WhatsApp</dt><dd><a href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>(21) 97874-5145</a></dd></div></dl>
 <div class="lk"><a class="lnk" href="{MAPS}" target="_blank" rel="noopener">{e(t['dir'])}</a><a class="lnk" href="{IG}" target="_blank" rel="noopener">Instagram</a></div></div>
 </section>
 <section class="end">
 <img class="dia2" src="{A}diamante.svg" alt="" width="120" height="100" loading="lazy">
-<div class="wrap" data-r><img src="{A}monograma.svg" alt="" width="48" height="90">{h(t['h_end'])}<p>{e(t['p_end'])}</p>{btn(t['cta'], wa(t['wa']), 'light')}</div>
+<div class="wrap" data-r><img src="{A}monograma.svg" alt="" width="48" height="90">{h(t['h_end'])}<p>{e(t['p_end'])}</p>{btn(t['cta'], wa(t['wa']), 'light')}<a class="lnk" href="{BOOK}" target="_blank" rel="noopener">{e(t['book'])}</a></div>
 </section>
 </main>
 <footer class="ft">
