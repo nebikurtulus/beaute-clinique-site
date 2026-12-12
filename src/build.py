@@ -166,7 +166,7 @@ def page(k):
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
     def chips(lst): return ''.join(f'<li><a class="chip" href="{e(wa(t["wa_sv"].format(x)))}" target="_blank" rel="noopener" data-wa>{e(x)}{ARROW}</a></li>' for x in lst)
     rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul></div></div>' for i,(n,lst) in enumerate(t['groups']))
-    sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-{big}.webp {big}w" sizes="(min-width:960px) 340px, 90vw" alt="{e(a)}" width="{big}" height="{hh}" loading="lazy"></figure>' for i,(f,big,hh,a) in enumerate(zip(['sala','recepcao'],[1000,1086],[1333,1448],[t['alt_sp'][0],t['alt_rec']])))
+    sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-{big}.webp {big}w" sizes="(min-width:960px) 340px, 90vw" alt="{e(a)}" width="{big}" height="{hh}" loading="lazy"></figure>' for i,(f,big,hh,a) in enumerate(zip(['sala','recepcao2'],[1000,1013],[1333,1448],[t['alt_sp'][0],t['alt_rec']])))
     steps = ''.join(f'<div class="step" data-r><span class="serif sn" aria-hidden="true">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
     ids = ['tratamentos','sobre','como','onde']
     nav = ''.join(f'<a href="#{i}">{e(n)}</a>' for i,n in zip(ids,t['nav']))
