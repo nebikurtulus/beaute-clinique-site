@@ -221,3 +221,32 @@ h2.serif{font-size:clamp(36px,4.3vw,62px);line-height:1.04}
 }
 
 .bio{display:grid;gap:14px}
+/* treatment group pages */
+.more{align-self:flex-start;margin-top:-4px}
+.sh{padding-top:24px;padding-bottom:56px;display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.sh h1.serif{font-size:clamp(40px,5.6vw,84px);max-width:15ch}
+.sh .lead{max-width:560px}
+.bc{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--ink2)}.bc a{color:inherit;text-underline-offset:4px}.bc [aria-current]{color:var(--ink)}
+.tl ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.ti{padding:28px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.ti h2.serif{font-size:clamp(28px,2.6vw,36px);line-height:1.1}
+.ti p{font-size:16px;line-height:1.65;color:var(--ink2);font-weight:300;max-width:52ch}
+.note{font-size:13px;color:var(--ink2);padding:20px 0 0;border-top:1px solid var(--line)}
+.fqs{padding-top:72px;padding-bottom:24px;display:grid;gap:28px}
+.fql{display:flex;flex-direction:column}
+.fq{border-top:1px solid var(--line)}.fq:last-child{border-bottom:1px solid var(--line)}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;font-size:22px;line-height:1.25;padding:14px 0}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary span{font-family:Jost,sans-serif;font-size:22px;color:var(--goldt);transition:transform .3s}.fq[open] summary span{transform:rotate(45deg)}
+.fq p{font-size:16px;line-height:1.7;color:var(--ink2);font-weight:300;padding:0 0 22px;max-width:60ch}
+.ot{padding-top:64px;padding-bottom:88px;display:flex;flex-direction:column;gap:20px}
+.ocs{display:grid;gap:12px}
+.oc{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;padding:0 24px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);transition:background .3s,border-color .3s}
+.oc .serif{font-size:26px}.oc:hover{background:var(--surface);border-color:var(--surface)}
+@media (min-width:960px){
+.sh{padding-top:40px;padding-bottom:88px}
+.tl ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:72px}
+.ti{padding:36px 0}
+.fqs{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;padding-top:120px}
+.ocs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

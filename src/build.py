@@ -1,4 +1,4 @@
-import os, shutil, html, urllib.parse, hashlib
+import os, shutil, html, urllib.parse, hashlib, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, 'dist')
 DOMAIN = 'https://beauteclinique.net.br'
@@ -165,12 +165,13 @@ def page(k):
     langs = f'<details class="lang"><summary>{GLOBE}<span class="vh">{e(t["langl"])}: {T[k]["name"]} </span><span aria-hidden="true">{k.upper()}</span><span class="vh">({k.upper()})</span>{CHEV}</summary><ul>{items}</ul></details>'
     mq = ''.join(f'<span>{e(m)}</span><span class="st">✦</span>' for m in t['mq'])
     def chips(lst): return ''.join(f'<li><a class="chip" href="{e(wa(t["wa_sv"].format(x)))}" target="_blank" rel="noopener" data-wa>{e(x)}{ARROW}</a></li>' for x in lst)
-    rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul></div></div>' for i,(n,lst) in enumerate(t['groups']))
+    more = lambda i: f'<a class="lnk more" href="/{SLUGS[i]}/">Saiba mais sobre {e(t["groups"][i][0].lower())}</a>' if k == 'pt' else ''
+    rows = ''.join(f'<div class="row" data-r><span class="n" aria-hidden="true">0{i+1}</span><div class="rt"><h3 class="serif rn">{e(n)}</h3><ul class="chips">{chips(lst)}</ul>{more(i)}</div></div>' for i,(n,lst) in enumerate(t['groups']))
     sp = ''.join(f'<figure class="zoom g{i+1}" data-r><img src="{A}{f}-600.webp" srcset="{A}{f}-600.webp 600w, {A}{f}-{big}.webp {big}w" sizes="(min-width:960px) 340px, 90vw" alt="{e(a)}" width="{big}" height="{hh}" loading="lazy"></figure>' for i,(f,big,hh,a) in enumerate(zip(['sala','recepcao2'],[1000,1013],[1333,1448],[t['alt_sp'][0],t['alt_rec']])))
     steps = ''.join(f'<div class="step" data-r><span class="serif sn" aria-hidden="true">0{i+1}</span><h3 class="serif">{e(n)}</h3><p>{e(d)}</p></div>' for i,(n,d) in enumerate(t['steps']))
     ids = ['tratamentos','sobre','como','onde']
     nav = ''.join(f'<a href="#{i}">{e(n)}</a>' for i,n in zip(ids,t['nav']))
-    ld = '{"@context":"https://schema.org","@type":"BeautySalon","name":"Beauté Clinique Estética Regenerativa","url":"%s%s","image":"%s/assets/og.jpg","telephone":"+55 21 97874-5145","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 297 - sala 205","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-051","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.9235249,"longitude":-43.2310891},"openingHours":["Mo-Fr 09:00-20:00","Sa 09:00-14:00"],"sameAs":["%s"]}' % (DOMAIN, t['path'], DOMAIN, IG)
+    ld = '{"@context":"https://schema.org","@type":"BeautySalon","@id":"%s/#clinic","name":"Beauté Clinique Estética Regenerativa","url":"%s%s","image":"%s/assets/og.jpg","telephone":"+55 21 97874-5145","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 297 - sala 205","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-051","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-22.9235249,"longitude":-43.2310891},"openingHours":["Mo-Fr 09:00-20:00","Sa 09:00-14:00"],"sameAs":["%s"]}' % (DOMAIN, DOMAIN, t['path'], DOMAIN, IG)
     return f'''<!doctype html>
 <html lang="{t['lang']}">
 <head>
@@ -264,11 +265,18 @@ def page(k):
 </body>
 </html>'''
 
+SLUGS = ['estetica-facial', 'harmonizacao-facial', 'estetica-corporal']
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'subpages.py'), encoding='utf-8').read())
+assert [g['slug'] for g in SUB] == SLUGS
+for g in SUB:
+    d = os.path.join(DIST, g['slug'])
+    os.makedirs(d, exist_ok=True)
+    open(os.path.join(d, 'index.html'), 'w').write(sub(g))
 for k in T:
     d = os.path.join(DIST, T[k]['path'].strip('/'))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w').write(page(k))
-urls = ''.join(f'<url><loc>{DOMAIN}{T[k]["path"]}</loc></url>' for k in T)
+urls = ''.join(f'<url><loc>{DOMAIN}{T[k]["path"]}</loc></url>' for k in T) + ''.join(f'<url><loc>{DOMAIN}/{g}/</loc></url>' for g in SLUGS)
 open(os.path.join(DIST,'sitemap.xml'),'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
 open(os.path.join(DIST,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(DIST,'_headers'),'w').write('/assets/*\n  Cache-Control: public, max-age=2592000\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
