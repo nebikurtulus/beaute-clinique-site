@@ -280,6 +280,8 @@ urls = ''.join(f'<url><loc>{DOMAIN}{T[k]["path"]}</loc></url>' for k in T) + ''.
 open(os.path.join(DIST,'sitemap.xml'),'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
 open(os.path.join(DIST,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(DIST,'_headers'),'w').write('/assets/*\n  Cache-Control: public, max-age=2592000\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
+# Google Search Console ownership file (hello@sparehourlabs.com). Keep it.
+open(os.path.join(DIST,'googlee948a703c5d0c005.html'),'w').write('google-site-verification: googlee948a703c5d0c005.html')
 HERE = os.path.dirname(os.path.abspath(__file__))
 for f in ('site.css', 'site.js'):
     shutil.copy(os.path.join(HERE, f), os.path.join(DIST, 'assets', f))
