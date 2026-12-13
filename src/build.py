@@ -29,7 +29,7 @@ T = {
           ('Harmonização Facial',['Botox','Bioestimulador de colágeno','Lipo de papada','Preenchimento facial','Ultrassom microfocado','Fotona 4D']),
           ('Estética Corporal',['Massagem modeladora','Drenagem linfática','Drenagem pós-operatória','Tratamento para gordura localizada','Tratamento para controle de peso','Tratamento para flacidez','Tratamento para celulite','Criolipólise','Ultrassom macrofocado'])],
   ey_ab='Quem cuida de você', quote='“Seu rosto merece um plano, não apenas um procedimento.”',
-  bio='A Beauté Clinique nasceu de um sonho da Bianca: criar um espaço onde cuidar de si seja leve, acolhedor e sem pressa. Aqui, cada atendimento começa com uma conversa e um plano feito para você, não com um procedimento pronto. A Bianca acompanha de perto cada etapa, do início ao fim.',
+  bio=['A Beauté Clinique nasceu de um sonho: criar um espaço onde o cuidado com a beleza e a autoestima fosse vivido de forma leve, acolhedora e especial.', 'Nosso propósito é proporcionar experiências de cuidado que valorizem a individualidade, fortaleçam a autoestima e despertem a confiança, fazendo com que cada pessoa se sinta única, segura e bem cuidada. Acreditamos que a excelência está nos detalhes.', 'Valorizamos o atendimento humanizado, a elegância, o acolhimento, a ética, a confiança e o compromisso com a qualidade.', 'Cada pessoa é única e merece uma atenção individualizada. Por isso, desenvolvemos protocolos personalizados, de acordo com suas necessidades e objetivos, com acompanhamento de profissionais qualificados em cada etapa.', 'Mais do que procedimentos, oferecemos cuidado, afeto e uma experiência que respeita a individualidade de cada pessoa.'],
   role='Fundadora',
   ey_sp='Nosso espaço', h_sp=('Um espaço pensado','para você'), p_sp='Salas reservadas, ambiente calmo e atendimento sem pressa, na Tijuca.',
   alt_sp=['Sala de atendimento da Beauté Clinique','Corredor dos consultórios','Corredor da clínica'],
@@ -63,7 +63,7 @@ T = {
           ('Facial harmonization',['Botox','Collagen biostimulator','Double chin reduction','Dermal fillers','Micro-focused ultrasound','Fotona 4D']),
           ('Body aesthetics',['Sculpting massage','Lymphatic drainage','Post-surgery lymphatic drainage','Localized fat treatment','Weight management treatment','Skin laxity treatment','Cellulite treatment','Cryolipolysis','Macro-focused ultrasound'])],
   ey_ab='Who takes care of you', quote='“Your face deserves a plan, not just a procedure.”',
-  bio='Beauté Clinique was born from Bianca’s dream: a place where taking care of yourself feels light, welcoming and unhurried. Here, every visit starts with a conversation and a plan made for you, not a ready-made procedure. Bianca follows each step closely, from start to finish.',
+  bio=['Beauté Clinique was born from a dream: to create a space where caring for your beauty and self-esteem feels light, welcoming and special.', 'Our purpose is to offer care that values individuality, strengthens self-esteem and builds confidence, so that every person feels unique, safe and well looked after. We believe excellence lies in the details.', 'We value human, personal care, elegance, warmth, ethics, trust and a commitment to quality.', 'Every person is unique and deserves individual attention. That is why we create personalized protocols based on your needs and goals, with qualified professionals following you at every step.', 'More than procedures, we offer care, kindness and an experience that respects each person’s individuality.'],
   role='Founder',
   ey_sp='Our space', h_sp=('A space designed','for you'), p_sp='Private treatment rooms, a calm setting and unhurried care, in Tijuca.',
   alt_sp=['Treatment room at Beauté Clinique','Hallway to the treatment rooms','Clinic hallway'],
@@ -97,7 +97,7 @@ T = {
           ('Armonización facial',['Bótox','Bioestimulador de colágeno','Reducción de papada','Relleno facial','Ultrasonido microfocalizado','Fotona 4D']),
           ('Estética corporal',['Masaje modelador','Drenaje linfático','Drenaje postoperatorio','Tratamiento para grasa localizada','Tratamiento para control de peso','Tratamiento para flacidez','Tratamiento para celulitis','Criolipólisis','Ultrasonido macrofocalizado'])],
   ey_ab='Quién te cuida', quote='“Tu rostro merece un plan, no solo un procedimiento.”',
-  bio='Beauté Clinique nació de un sueño de Bianca: crear un espacio donde cuidarse sea ligero, acogedor y sin prisa. Aquí, cada atención empieza con una conversación y un plan hecho para ti, no con un procedimiento estándar. Bianca acompaña de cerca cada etapa, de principio a fin.',
+  bio=['Beauté Clinique nació de un sueño: crear un espacio donde el cuidado de la belleza y la autoestima se viviera de forma ligera, acogedora y especial.', 'Nuestro propósito es ofrecer experiencias de cuidado que valoren la individualidad, fortalezcan la autoestima y despierten la confianza, para que cada persona se sienta única, segura y bien cuidada. Creemos que la excelencia está en los detalles.', 'Valoramos la atención humanizada, la elegancia, la calidez, la ética, la confianza y el compromiso con la calidad.', 'Cada persona es única y merece una atención individualizada. Por eso desarrollamos protocolos personalizados, según tus necesidades y objetivos, con el acompañamiento de profesionales cualificados en cada etapa.', 'Más que procedimientos, ofrecemos cuidado, afecto y una experiencia que respeta la individualidad de cada persona.'],
   role='Fundadora',
   ey_sp='Nuestro espacio', h_sp=('Un espacio pensado','para ti'), p_sp='Salas privadas, un ambiente tranquilo y atención sin prisa, en Tijuca.',
   alt_sp=['Sala de atención de Beauté Clinique','Pasillo de los consultorios','Pasillo de la clínica'],
@@ -131,7 +131,7 @@ T = {
           ('Harmonisation du visage',['Botox','Biostimulateur de collagène','Réduction du double menton','Comblement du visage','Ultrasons microfocalisés','Fotona 4D']),
           ('Esthétique du corps',['Massage remodelant','Drainage lymphatique','Drainage post-opératoire','Traitement de la graisse localisée','Accompagnement du contrôle du poids','Traitement du relâchement cutané','Traitement de la cellulite','Cryolipolyse','Ultrasons macrofocalisés'])],
   ey_ab='Qui prend soin de vous', quote='« Votre visage mérite un plan, pas seulement un acte. »',
-  bio='Beauté Clinique est née d’un rêve de Bianca : créer un lieu où prendre soin de soi est léger, chaleureux et sans précipitation. Ici, chaque rendez-vous commence par une conversation et un plan conçu pour vous, pas par un acte tout prêt. Bianca suit de près chaque étape, du début à la fin.',
+  bio=['Beauté Clinique est née d’un rêve : créer un lieu où prendre soin de sa beauté et de son estime de soi se vit de façon légère, chaleureuse et unique.', 'Notre mission est d’offrir des soins qui valorisent l’individualité, renforcent l’estime de soi et éveillent la confiance, pour que chaque personne se sente unique, en sécurité et bien entourée. Nous croyons que l’excellence se trouve dans les détails.', 'Nous attachons de l’importance à un accueil humain, à l’élégance, à la bienveillance, à l’éthique, à la confiance et à l’exigence de qualité.', 'Chaque personne est unique et mérite une attention individuelle. C’est pourquoi nous élaborons des protocoles personnalisés, selon vos besoins et vos objectifs, avec l’accompagnement de professionnels qualifiés à chaque étape.', 'Plus que des soins esthétiques, nous offrons de l’attention, de la tendresse et une expérience qui respecte l’individualité de chacun.'],
   role='Fondatrice',
   ey_sp='Notre espace', h_sp=('Un lieu pensé','pour vous'), p_sp='Des salles privées, une ambiance calme et des soins sans précipitation, à Tijuca.',
   alt_sp=['Salle de soins de Beauté Clinique','Couloir des cabinets','Couloir de la clinique'],
@@ -223,7 +223,7 @@ def page(k):
 <section id="sobre" class="ab">
 <div class="wrap abg">
 <div class="abp" data-r><div class="frame2"></div><div class="zoom"><img src="{A}bianca-espelho-800.webp" alt="{e(t['alt_ab'])}" width="800" height="1067" loading="lazy"></div></div>
-<div class="abt" data-r><p class="ey">{e(t['ey_ab'])}</p><p class="serif quote">{e(t['quote'])}</p><p class="body">{e(t['bio'])}</p>
+<div class="abt" data-r><p class="ey">{e(t['ey_ab'])}</p><p class="serif quote">{e(t['quote'])}</p><div class="bio">{''.join(f'<p class="body">{e(x)}</p>' for x in t['bio'])}</div>
 <div class="sig"><img src="{A}monograma.svg" alt="" width="30" height="56"><div><span class="serif">Bianca Rodrigues</span><span class="role">{e(t['role'])}</span></div></div></div>
 </div>
 </section>
@@ -272,4 +272,7 @@ urls = ''.join(f'<url><loc>{DOMAIN}{T[k]["path"]}</loc></url>' for k in T)
 open(os.path.join(DIST,'sitemap.xml'),'w').write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
 open(os.path.join(DIST,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n')
 open(os.path.join(DIST,'_headers'),'w').write('/assets/*\n  Cache-Control: public, max-age=2592000\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n')
+HERE = os.path.dirname(os.path.abspath(__file__))
+for f in ('site.css', 'site.js'):
+    shutil.copy(os.path.join(HERE, f), os.path.join(DIST, 'assets', f))
 print('built', list(T))

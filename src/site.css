@@ -219,3 +219,5 @@ h2.serif{font-size:clamp(36px,4.3vw,62px);line-height:1.04}
 .ftc{flex-direction:row;gap:72px}.ftb{flex-direction:row;justify-content:space-between;padding-top:24px;font-size:12px;letter-spacing:.04em}
 .bar{display:none}
 }
+
+.bio{display:grid;gap:14px}
