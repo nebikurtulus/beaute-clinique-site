@@ -272,6 +272,7 @@ for g in SUB:
     d = os.path.join(DIST, g['slug'])
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w').write(sub(g))
+open(os.path.join(DIST, '404.html'), 'w').write(notfound())
 for k in T:
     d = os.path.join(DIST, T[k]['path'].strip('/'))
     os.makedirs(d, exist_ok=True)

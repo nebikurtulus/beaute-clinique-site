@@ -141,3 +141,38 @@ def sub(g):
 <script src="{A}site.js?v={VJS}" defer></script>
 </body>
 </html>'''
+
+
+def notfound():
+    t = T['pt']; A = '/assets/'
+    nav = ''.join(f'<a href="/#{i}">{e(n)}</a>' for i, n in zip(['tratamentos','sobre','como','onde'], t['nav']))
+    links = ''.join(f'<a class="oc" href="{u}"><span class="serif">{e(n)}</span>{ARROW}</a>' for u, n in [('/', 'Página inicial')] + [(f'/{g["slug"]}/', g['name']) for g in SUB])
+    return f'''<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Página não encontrada | Beauté Clinique</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F2EC">
+<link rel="icon" href="{A}favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{A}site.css?v={VCSS}">
+</head>
+<body class="subp">
+<a class="skip" href="#main">{e(t['skip'])}</a>
+<header class="hd wrap">
+<a class="logo" href="/" aria-label="Beauté Clinique, página inicial"><img src="{A}monograma.svg" alt="" width="32" height="60"><img src="{A}wordmark.svg" alt="" width="212" height="28"></a>
+<nav class="nav" aria-label="Menu">{nav}</nav>
+<div class="hr"><a class="ghost" href="{e(wa(t['wa']))}" target="_blank" rel="noopener" data-wa>{e(t['cta_short'])}</a></div>
+</header>
+<main id="main">
+<section class="sh wrap">
+<p class="ey">Erro 404 · Page not found</p>
+<h1 class="serif">Esta página <em>não existe.</em></h1>
+<p class="lead">O endereço pode ter mudado ou sido digitado errado. Escolha um caminho abaixo ou fale com a gente pelo WhatsApp.</p>
+<div class="acts">{btn(t['cta'], wa(t['wa']))}</div>
+</section>
+<section class="ot wrap"><div class="ocs">{links}</div></section>
+</main>
+</body>
+</html>'''
